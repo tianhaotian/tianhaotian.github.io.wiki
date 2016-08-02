@@ -29,3 +29,5 @@ src/lxml/includes/etree_defs.h:14:10: fatal error: 'libxml/xmlversion.h' file no
 I solve it through "sudo"
 
 3.My spider could work, but it isn't perfect. We want to deal with number instead of text. So I still make it better.
+
+PM 9:15  MySQL connect successful but it doesn't work
